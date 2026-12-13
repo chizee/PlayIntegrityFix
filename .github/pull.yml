@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: inject_s
+    upstream: KOWX712:inject_s
+    mergeMethod: hardreset
+    mergeUnstable: true
